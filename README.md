@@ -34,14 +34,14 @@
 
 <table>
   <tr>
-    <td align="center" valign="top"><img width="240" src="https://i.ibb.co/d0k3q025/file-000000006ee08208b0e9ac84c155b026.png" alt="Rohan with a cat on a GTA street" /><br/><sub>Street mode</sub></td>
-    <td align="center" valign="top"><img width="240" src="https://i.ibb.co/twJb0nbr/file-0000000014b88211a0cf3853a4059c2c.png" alt="Rohan stressed, hands on head" /><br/><sub>Debugging boss level</sub></td>
-    <td align="center" valign="top"><img width="240" src="https://i.ibb.co/995ZWPFC/file-0000000066d482089b3ae579a4e53b62.png" alt="Rohan with laptop in GTA style" /><br/><sub>Main mission: ship code</sub></td>
+    <td align="center" valign="top"><img width="240" src="https://i.postimg.cc/0y9VDfKN/file-000000006ee08208b0e9ac84c155b026.webp" alt="Rohan with a cat on a GTA street" /><br/><sub>Street mode</sub></td>
+    <td align="center" valign="top"><img width="240" src="https://i.postimg.cc/JzRpZqHs/file-0000000014b88211a0cf3853a4059c2c.webp" alt="Rohan stressed, hands on head" /><br/><sub>Debugging boss level</sub></td>
+    <td align="center" valign="top"><img width="240" src="https://i.postimg.cc/6pBMn047/file-0000000066d482089b3ae579a4e53b62.webp" alt="Rohan with laptop in GTA style" /><br/><sub>Main mission: ship code</sub></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><img width="240" src="https://i.ibb.co/HD2vPq2K/file-0000000043108208af9a55508cd96e33.png" alt="Rohan relaxing with headphones" /><br/><sub>AFK recharge</sub></td>
-    <td align="center" valign="top"><img width="240" src="https://i.ibb.co/hxMW7ThK/file-0000000089688211b2a87ccc8887e09c.png" alt="Rohan with a briefcase of money, GTA style" /><br/><sub>Freelance mode</sub></td>
-    <td align="center" valign="top"><img width="240" src="https://i.ibb.co/1fSx9fqM/file-000000008710820890424b1b4283c12c.png" alt="Rohan relaxing by his code setup" /><br/><sub>Code review mode</sub></td>
+    <td align="center" valign="top"><img width="240" src="https://i.postimg.cc/XYnsd8By/file-0000000043108208af9a55508cd96e33.webp" alt="Rohan relaxing with headphones" /><br/><sub>AFK recharge</sub></td>
+    <td align="center" valign="top"><img width="240" src="https://i.postimg.cc/52fsL3Qz/file-0000000089688211b2a87ccc8887e09c.webp" alt="Rohan with a briefcase of money, GTA style" /><br/><sub>Freelance mode</sub></td>
+    <td align="center" valign="top"><img width="240" src="https://i.postimg.cc/qvp1yL6c/file-000000008710820890424b1b4283c12c.webp" alt="Rohan relaxing by his code setup" /><br/><sub>Code review mode</sub></td>
   </tr>
 </table>
 
